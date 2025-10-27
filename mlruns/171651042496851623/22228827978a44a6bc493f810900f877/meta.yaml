@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ruthr/OneDrive/Documents/Customer_Segmentation-End-to-End/mlruns/171651042496851623/22228827978a44a6bc493f810900f877/artifacts
+end_time: 1761586361160
+entry_point_name: ''
+experiment_id: '171651042496851623'
+lifecycle_stage: active
+run_id: 22228827978a44a6bc493f810900f877
+run_name: Complete_Segmentation_Pipeline
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761586341477
+status: 3
+tags: []
+user_id: ruthr

@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ruthr/OneDrive/Documents/Customer_Segmentation-End-to-End/mlruns/171651042496851623/models/m-eea898debcb646b592a58573a9767ee5/artifacts
+creation_timestamp: 1761586341620
+experiment_id: '171651042496851623'
+last_updated_timestamp: 1761586348147
+model_id: m-eea898debcb646b592a58573a9767ee5
+model_type: null
+name: scaler_model
+source_run_id: 22228827978a44a6bc493f810900f877
+status: 2
+status_message: null

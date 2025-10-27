@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ruthr/OneDrive/Documents/Customer_Segmentation-End-to-End/mlruns/171651042496851623/models/m-b65dbd18fe3442baa7498b4b596e776e/artifacts
+creation_timestamp: 1761586355232
+experiment_id: '171651042496851623'
+last_updated_timestamp: 1761586359731
+model_id: m-b65dbd18fe3442baa7498b4b596e776e
+model_type: null
+name: kmeans_model
+source_run_id: 22228827978a44a6bc493f810900f877
+status: 2
+status_message: null
