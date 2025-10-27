@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ruthr/OneDrive/Documents/Customer_Segmentation-End-to-End/mlruns/413758980312374243/6c7f97861dfe45c0b6ab9a6cb9d90705/artifacts
+end_time: 1761484420947
+entry_point_name: ''
+experiment_id: '413758980312374243'
+lifecycle_stage: active
+run_id: 6c7f97861dfe45c0b6ab9a6cb9d90705
+run_name: sedate-panda-737
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761484408395
+status: 3
+tags: []
+user_id: ruthr

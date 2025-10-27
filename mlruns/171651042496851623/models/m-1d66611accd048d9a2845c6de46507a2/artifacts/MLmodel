@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/ruthr/OneDrive/Documents/Customer_Segmentation-End-to-End/mlruns/171651042496851623/models/m-1d66611accd048d9a2845c6de46507a2/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.18
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.5.1
+model_id: m-1d66611accd048d9a2845c6de46507a2
+model_size_bytes: 36789
+model_uuid: m-1d66611accd048d9a2845c6de46507a2
+prompts: null
+run_id: 7b0aaf5c3cdb4e4a8ab12b250a47cab6
+utc_time_created: '2025-10-27 16:34:29.338170'

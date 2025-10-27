@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ruthr/OneDrive/Documents/Customer_Segmentation-End-to-End/mlruns/171651042496851623/models/m-d6eb05df7493483197371791ff223550/artifacts
+creation_timestamp: 1761582861076
+experiment_id: '171651042496851623'
+last_updated_timestamp: 1761582865382
+model_id: m-d6eb05df7493483197371791ff223550
+model_type: null
+name: pca_model
+source_run_id: 7b0aaf5c3cdb4e4a8ab12b250a47cab6
+status: 2
+status_message: null

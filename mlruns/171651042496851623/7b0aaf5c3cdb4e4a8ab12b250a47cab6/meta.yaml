@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ruthr/OneDrive/Documents/Customer_Segmentation-End-to-End/mlruns/171651042496851623/7b0aaf5c3cdb4e4a8ab12b250a47cab6/artifacts
+end_time: 1761582876838
+entry_point_name: ''
+experiment_id: '171651042496851623'
+lifecycle_stage: active
+run_id: 7b0aaf5c3cdb4e4a8ab12b250a47cab6
+run_name: KMeans_Clustering_v1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761582850621
+status: 3
+tags: []
+user_id: ruthr
